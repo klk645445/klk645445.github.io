@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Starlock · The Sky Above Your Street</title>
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+            onload="renderMathInElement(document.body, {delimiters: [{left: '\\[', right: '\\]', display: true}, {left: '\\(', right: '\\)', display: false}]});"></script>
+    <style>
+        .lede { font-size: 18px; color: #333; }
+        .team { color: #555; font-size: 15px; margin-top: 2px; }
+        .wide { margin: 22px 0; }
+        .wide img, .wide video { width: 100%; border: 1px solid #ddd; display: block; }
+        .katex-display { overflow-x: auto; overflow-y: hidden; padding: 2px 0; }
+        table { border-collapse: collapse; width: 100%; font-size: 15px; margin: 18px 0; }
+        th, td { text-align: left; padding: 7px 10px; border-bottom: 1px solid #e3e3e3; vertical-align: top; }
+        th { font-weight: 600; border-bottom: 2px solid #ccc; }
+        td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+        .scroll { overflow-x: auto; }
+        .callout { background: #f5f7fa; border-left: 3px solid #14508c; padding: 12px 16px; margin: 20px 0; font-size: 16px; }
+        .bad { color: #b3261e; }
+        .good { color: #1e7a46; }
+        .toc { font-size: 15px; columns: 2; column-gap: 32px; padding-left: 20px; }
+        @media (max-width: 600px) { .toc { columns: 1; } }
+
+        /* ====== the interactive viewer, dark like a night photo ====== */
+        .viewer { background: #0b1020; color: #e8ecf6; border-radius: 10px; padding: 14px; margin: 22px 0;
+                  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 14px; line-height: 1.45; }
+        .picker { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 6px; margin-bottom: 10px; }
+        .picker button { flex: none; width: 76px; height: 76px; padding: 0; border: 2px solid transparent; border-radius: 8px;
+                         overflow: hidden; background: #000; cursor: pointer; }
+        .picker button.on { border-color: #ffd60a; }
+        .picker img { width: 100%; height: 100%; object-fit: cover; display: block; }
+        .compare { position: relative; line-height: 0; touch-action: none; cursor: ew-resize; user-select: none;
+                   border-radius: 6px; overflow: hidden; background: #000; width: fit-content; max-width: 100%; margin: 0 auto; }
+        .compare img { max-width: 100%; max-height: 75vh; width: auto; display: block; pointer-events: none; -webkit-user-drag: none; }
+        .compare .before img { max-height: none; width: 100%; }
+        .compare .before { position: absolute; inset: 0; }
+        .compare .before img { height: 100%; object-fit: cover; }
+        .handle { position: absolute; top: 0; bottom: 0; width: 2px; background: #fff; box-shadow: 0 0 8px #000a; }
+        .handle::after { content: "◂ ▸"; position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%);
+                         background: #fff; color: #111; font: 600 12px/1 sans-serif; padding: 7px 8px; border-radius: 20px; white-space: nowrap; }
+        .tag { position: absolute; top: 10px; padding: 3px 9px; border-radius: 7px; background: #000a; font-size: 13px; line-height: 1.4; }
+        .tag.left { left: 10px; } .tag.right { right: 10px; }
+        .tools { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0; }
+        .tools button, .nightctl button { background: #151e34; color: #e8ecf6; border: 1px solid #2a3a62; border-radius: 8px;
+                       padding: 6px 11px; font: inherit; cursor: pointer; }
+        .tools button.on { border-color: #ffd60a; color: #ffd60a; }
+        .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 6px; }
+        .stat { background: #151e34; border-radius: 8px; padding: 7px 10px; }
+        .stat div:first-child { color: #8f9bb8; font-size: 12px; }
+        .legend { color: #8f9bb8; font-size: 13px; margin: 0 0 8px; }
+        .viewer h4 { font-size: 15px; margin: 18px 0 4px; font-weight: 600; }
+        .viewer p.sub { color: #8f9bb8; margin: 0 0 10px; }
+        .big { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 6px; margin-bottom: 10px; }
+        .big div { background: #151e34; border-radius: 8px; padding: 8px 10px; }
+        .big b { display: block; font-size: 20px; color: #34c759; }
+        .big span { color: #8f9bb8; font-size: 12.5px; }
+        .zooms { width: 100%; border-radius: 6px; display: block; }
+        .nightview { position: relative; line-height: 0; border-radius: 6px; overflow: hidden; background: #000;
+                     width: fit-content; max-width: 100%; margin: 0 auto; }
+        .nightview img { max-width: 100%; max-height: 75vh; width: auto; display: block; }
+        .clock { position: absolute; left: 10px; bottom: 10px; line-height: 1.3; background: #000b; border-radius: 8px;
+                 padding: 5px 10px; font-size: 18px; font-variant-numeric: tabular-nums; }
+        .clock small { display: block; font-size: 12px; color: #8f9bb8; }
+        .nightctl { display: flex; align-items: center; gap: 10px; margin-top: 10px; }
+        .nightctl .track { flex: 1; position: relative; }
+        .nightctl input { width: 100%; accent-color: #ffd60a; margin: 0; }
+        .nightctl .mark { position: absolute; top: -17px; transform: translateX(-50%); font-size: 11px; color: #ffd60a; white-space: nowrap; }
+        .nightctl .ends { display: flex; justify-content: space-between; color: #8f9bb8; font-size: 12px; }
+        .hidden { display: none !important; }
+    </style>
+</head>
+<body>
+    <nav><a href="../index.html">Back to portfolio</a></nav>
+
+    <h1>Starlock · The Sky Above Your Street</h1>
+    <p class="date">CS180 Final Project, Fall 2026</p>
+    <p class="team">Kway Ler Koon, Moo Sheng Yan, Chen Kangxiang</p>
+
+    <p class="lede">
+        Take a night photo in Berkeley and you get an orange glow and a handful of stars. Starlock takes that one phone
+        photo and puts back the sky that was really above it: the right stars and the Milky Way, in the right places for
+        that street at that moment, as if every city light went out. It does this by locking onto the few stars that
+        survive the light pollution, which places the sky to about a tenth of a degree. The phone's compass, which
+        stargazing apps rely on, was 1 to 8 degrees off on our photos.
+    </p>
+
+    <div class="viewer" id="hero"></div>
+    <p style="font-size:14px;color:#555;margin-top:-12px">
+        Drag the slider. Left is the photo as shot on an iPhone, right is the same photo with the true sky. Use the buttons
+        to show constellation lines, two hours of star trails, or the proof that the stars are in the right places.
+    </p>
+
+    <h3>Contents</h3>
+    <ol class="toc">
+        <li><a href="#motivation">Why do this</a></li>
+        <li><a href="#existing">What already exists</a></li>
+        <li><a href="#idea">Our idea</a></li>
+        <li><a href="#how">How it works</a></li>
+        <li><a href="#results">Results: is it the real sky?</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#extras">Star trails and the whole night</a></li>
+        <li><a href="#process">How the project evolved</a></li>
+        <li><a href="#limits">Limitations and future work</a></li>
+        <li><a href="#demo">Demo</a></li>
+        <li><a href="#refs">References</a></li>
+    </ol>
+
+    <!-- ================================================================== -->
+    <h2 id="motivation">1. Why do this</h2>
+    <p>
+        More than 99% of people in the U.S. and Europe live under light-polluted skies, and the Milky Way is hidden
+        from nearly 80% of North Americans (Falchi et al., 2016). Most people have never seen the sky above their own
+        home. That sky is still there, and it is completely predictable: given a place and a time, astronomy says
+        exactly which stars are overhead. What a photo is missing is the light. We wanted to give the sky back from a
+        single ordinary phone photo, with no tripod, no trip to a dark site, and no hand editing.
+    </p>
+
+    <!-- ================================================================== -->
+    <h2 id="existing">2. What already exists</h2>
+    <p>
+        Since 2010 the photographer Thierry Cohen has made <em>Darkened Cities</em>. He
+        records the exact time, direction and coordinates of each city photo, travels to a remote place at the same
+        latitude to photograph the matching sky, and composites the two. The results are striking, but each image
+        takes a trip and hours of work.
+    </p>
+    <p>
+        Photo editors such as Photoshop and Luminar can swap in a starry sky
+        automatically, but they paste a preset image. The stars have nothing to do with where or when the photo was
+        taken.
+    </p>
+    <p>
+        Apps such as Night Sky, SkyView and Star Walk know exactly which stars are up
+        and draw them over the live camera view. They place the stars using the phone's compass and motion sensors.
+        That makes them only as accurate as the compass, which is easily thrown off by metal, cars and buildings
+        (SkySafari's own documentation says it "can easily be wrong by ten degrees or more"). They also draw a chart
+        over a live view, not a photograph.
+    </p>
+    <p>
+        Astrometry.net (Lang et al., 2010) recovers where a telescope or
+        camera was pointing from the pattern of stars in an image, with no other information. It is built for images
+        full of stars and struggles when only a handful are visible in a wide phone frame, which is exactly the city
+        case.
+    </p>
+    <div class="scroll">
+    <table>
+        <tr><th>Approach</th><th>Real sky for that place and time?</th><th>In your own photo?</th><th>How it's placed</th></tr>
+        <tr><td>Darkened Cities</td><td class="good">yes</td><td class="good">yes</td><td>by hand, a separate trip per image</td></tr>
+        <tr><td>Sky replacement</td><td class="bad">no, a preset image</td><td class="good">yes</td><td>not placed at all</td></tr>
+        <tr><td>Stargazing apps</td><td class="good">yes</td><td class="bad">no, live overlay</td><td>compass, <span class="bad">1–8° off on our photos</span></td></tr>
+        <tr><td>Astrometry.net</td><td class="good">yes</td><td>labels only</td><td>needs many stars</td></tr>
+        <tr><td>Starlock</td><td class="good">yes</td><td class="good">yes, rendered and blended</td><td><span class="good">a few stars in the photo, about 0.1°</span></td></tr>
+    </table>
+    </div>
+
+    <!-- ================================================================== -->
+    <h2 id="idea">3. Our idea</h2>
+    <p>
+        A phone photo already records where and when it was taken and the lens focal length. With a star catalogue,
+        that tells us exactly which stars were above the horizon and where each one sat in the sky. The one missing
+        piece is <em>which way the camera was pointing</em>.
+    </p>
+    <p>
+        iPhone photos also store two sensor readings: a compass heading and the direction of gravity. Gravity turns out
+        to be good, giving the camera's tilt and roll to within about 1.5°. The compass is not. On our photos it was off
+        by up to about 10°, which moves whole constellations, and when the camera points steeply up the stored heading
+        flips by about 180°, because it then describes the top of the phone rather than the camera.
+    </p>
+    <div class="callout">
+        So we treat the sensors as a first guess and lock onto the few bright stars that survive in a city photo.
+        Because we already know the place, the time and which way is down, this becomes a small, CS180-style alignment
+        problem: estimate a rotation from a handful of correspondences. Two matched stars are enough to pin the camera
+        to about a tenth of a degree.
+    </div>
+
+    <!-- ================================================================== -->
+    <h2 id="how">4. How it works</h2>
+    <p>Every step below runs on one Berkeley photo, taken on 18 Nov 2026 at 6:58 pm facing west, hazy with clouds.</p>
+
+    <h3>Step 1 · Read the photo's metadata</h3>
+    <p>
+        From the original HEIC file we read the time, the GPS location, the 35 mm-equivalent focal length, the compass
+        heading (<code>GPSImgDirection</code>) and the gravity vector, which Apple stores in the photo's maker notes.
+        Messaging apps strip all of this, so photos have to be sent by AirDrop or as files. Time and location give
+        every catalogue star's altitude and azimuth. For a star at right ascension \(\alpha\) and declination
+        \(\delta\), seen from latitude \(\varphi\) at local sidereal time LST:
+    </p>
+    \[ H = \mathrm{LST} - \alpha, \qquad \sin(\mathrm{alt}) = \sin\varphi\,\sin\delta + \cos\varphi\,\cos\delta\,\cos H \]
+    <p>with a matching formula for azimuth, plus corrections for precession and atmospheric refraction.</p>
+    <figure class="wide"><img src="out_path/step1.jpg" alt="step 1, the photo and its metadata" loading="lazy"></figure>
+
+    <h3>Step 2 · Find the sky</h3>
+    <p>
+        We don't use a learned model. We split the photo into about 1,500 SLIC superpixels for a rough answer and pick
+        regions we are sure are sky and sure are ground. From those we learn colour models <em>for this photo</em>,
+        since Berkeley's orange glow looks nothing like a Yosemite sky, and re-decide every pixel against them. A
+        watershed on edge strength moves the boundary onto the real roof and branch edges. Gaps inside tree canopies
+        count as sky only if they are smooth, sky-coloured and near the main sky. Finally, a colour guided filter turns
+        the hard mask into a soft one that follows fine detail in the original photo.
+    </p>
+    <figure class="wide"><img src="out_path/step2.jpg" alt="step 2, the sky mask" loading="lazy"></figure>
+
+    <h3>Step 3 · Detect bright dots</h3>
+    <p>
+        A white top-hat filter picks out small bright points. Searching only inside the sky mask matters a lot: it
+        raised the share of detected dots that are real stars from 4–30% to 41–70%. The rest are street lights, lit
+        windows and bright leaves, which would otherwise be matched as stars.
+    </p>
+    <figure class="wide"><img src="out_path/step3.jpg" alt="step 3, bright dots with and without the mask" loading="lazy"></figure>
+
+    <h3>Step 4 · Start from compass and gravity, then vote</h3>
+    <p>
+        We project the bright catalogue stars through the camera the sensors suggest, then search nearby rotations
+        (±25° of heading, ±4° of tilt, ±3° of roll) for the one that lands the most catalogue stars on detected dots.
+        The vote has one clear peak. When the camera points more than about 52° up, the compass may have flipped, so we
+        search every heading.
+    </p>
+    <figure class="wide"><img src="out_path/step4.jpg" alt="step 4, the vote over rotations" loading="lazy"></figure>
+
+    <h3>Step 5 · Least squares on every matched star</h3>
+    <p>
+        The camera is a pinhole with heading, tilt, roll \(R\) and focal length \(f\) in pixels. A star in direction
+        \(\mathbf{d}\) lands at
+    </p>
+    \[ \mathbf{c} = R\,\mathbf{d}, \qquad x = \tfrac{W}{2} + f\,\frac{c_x}{c_z}, \qquad y = \tfrac{H}{2} + f\,\frac{c_y}{c_z} \]
+    <p>
+        We match each projected catalogue star to the nearest detected dot, then minimise the pixel distances with a
+        robust (soft L1) least squares over heading, tilt, roll and \(f\). We repeat with a shrinking match radius,
+        20, 12, 8 and then 6 pixels. On this photo it matches 49 stars with a fit error of 0.07°.
+    </p>
+    <figure class="wide"><img src="out_path/step5.jpg" alt="step 5, the least squares fit" loading="lazy"></figure>
+
+    <h3>Step 6 · Render the true sky through the same camera</h3>
+    <p>
+        We draw about 9,500 Hipparcos stars and the Milky Way from ESA's Gaia all-sky map through the solved camera.
+        Stars are projected forward; the Milky Way map is inverse-warped with bilinear sampling, as in our mosaic
+        project. Brightness is not a judgment call. We calibrated it once on a real dark-sky photo we took near
+        Yosemite looking up through the Milky Way, measuring how bright this phone records a star of each magnitude,
+        star colour and blur, the background, the noise and the Milky Way's strength. Stars near the horizon are dimmed
+        for the extra air they shine through.
+    </p>
+    <figure class="wide"><img src="out_path/step6.jpg" alt="step 6, the rendered sky" loading="lazy"></figure>
+
+    <h3>Step 7 · Put the new sky into the photo</h3>
+    <p>
+        Edge pixels are a mix of building and old orange sky, so a plain paste leaves a glowing outline. We estimate
+        the old sky near each edge with a masked blur and take it out of the edge pixels before blending:
+    </p>
+    \[ \text{fg} = \frac{I - a\cdot\text{sky}_\text{old}}{1 - a}, \qquad \text{out} = a\cdot\text{sky}_\text{new} + (1-a)\cdot\text{fg}_\text{dimmed} \]
+    <p>
+        The blend mask also covers clouds. Grey patches brighter than the sky around them are treated as sky, unless
+        they touch a blown-out lamp, so streetlights and unlit trees stay as photographed.
+    </p>
+    <figure class="wide"><img src="out_path/step7.jpg" alt="step 7, the blend" loading="lazy"></figure>
+
+    <!-- ================================================================== -->
+    <h2 id="results">5. Results: is it the real sky, or just a pretty one?</h2>
+    <p>
+        A wrong star field would still look like stars, so we checked four ways.
+    </p>
+
+    <h3>Check 1 · How few stars do you need?</h3>
+    <p>
+        For each of our seven photos we solved the camera from every matched star (the reference), then again from only
+        the brightest <em>k</em> stars, and measured how far the whole sky moved. The error is the mean angle between
+        where the two cameras send each pixel, over a grid covering the frame.
+    </p>
+    <figure class="wide"><img src="out_path/fig_accuracy.png" alt="accuracy against number of stars" loading="lazy"></figure>
+    <div class="scroll">
+    <table>
+        <tr><th>Photo</th><th class="num">Phone sensors only</th><th class="num">1 star + gravity</th><th class="num">2 stars</th><th class="num">10 stars</th></tr>
+        <tr><td>Berkeley, facing west</td><td class="num bad">3.09°</td><td class="num">0.89°</td><td class="num good">0.09°</td><td class="num">0.04°</td></tr>
+        <tr><td>Berkeley, facing south-east (moon)</td><td class="num bad">1.11°</td><td class="num">0.93°</td><td class="num good">0.06°</td><td class="num">0.03°</td></tr>
+        <tr><td>Yosemite, facing north-east</td><td class="num bad">0.92°</td><td class="num">0.36°</td><td class="num good">0.14°</td><td class="num">0.09°</td></tr>
+        <tr><td>Yosemite, facing west</td><td class="num bad">8.11°</td><td class="num">0.22°</td><td class="num good">0.17°</td><td class="num">0.11°</td></tr>
+        <tr><td>Yosemite, facing west (2nd phone)</td><td class="num bad">1.05°</td><td class="num">0.29°</td><td class="num good">0.08°</td><td class="num">0.07°</td></tr>
+        <tr><td>Yosemite, steeply up (Cygnus)</td><td class="num bad">58.6° (compass flipped)</td><td class="num">0.55°</td><td class="num good">0.08°</td><td class="num">0.08°</td></tr>
+        <tr><td>Yosemite, steeply up (Lyra)</td><td class="num bad">78.1° (compass flipped)</td><td class="num">0.29°</td><td class="num good">0.14°</td><td class="num">0.09°</td></tr>
+    </table>
+    </div>
+    <p>
+        The phone's sensors alone are 0.9° to 8° off, or far worse when the compass flips. One star plus gravity brings
+        that to 0.2°–0.9°, two stars to 0.06°–0.17°, and more stars barely help. Pairs more than 40° apart give about
+        half the error of pairs within 10°. In these photos one degree is about 49 pixels, so a tenth of a degree is
+        about 5 pixels. So a city photo with two visible stars is enough, which was our main open question.
+    </p>
+
+    <h3>Check 2 · Predict stars the solver never saw</h3>
+    <p>
+        Matching stars and then reporting how well they match would be circular. So for each matched star we removed
+        it, re-solved the camera from all the others, and predicted where that star should be. On the Berkeley photo
+        above, all 49 held-out stars land within 10 pixels, with a median miss of 2.7 pixels. A random sky would miss
+        by hundreds. The proof view in the <a href="#gallery">gallery</a> shows the photo's own pixels next to our
+        render for eight named stars.
+    </p>
+    <p>
+        The moon is a free extra check. On the moonlit Berkeley photo, the solver never uses the moon, yet the solved
+        camera puts it 0.1° from where it actually is in the photo.
+    </p>
+
+    <h3>Check 3 · Compare with independent software</h3>
+    <p>
+        We pointed Stellarium, a free planetarium program with completely separate code, using each solved camera, and
+        compared its star positions with ours. Across three photos, 72 bright stars agree to a median of 0.006° to
+        0.015°, under one pixel. This checks our astronomy (sidereal time, precession, refraction and projection).
+        The camera solve itself is checked by the photo in Check 2.
+    </p>
+    <figure class="wide"><img src="out_path/fig_stellarium.jpg" alt="Stellarium against our render" loading="lazy"></figure>
+
+    <h3>Check 4 · Erase the stars and regenerate them</h3>
+    <p>
+        On four clear Yosemite photos we erased every star except the two brightest, ran the whole pipeline on that
+        fake city photo, and compared the regenerated sky with the real one. It lands 0.11° to 0.31° from the real sky,
+        and 24% to 87% of the 100 brightest real stars get a regenerated star within 0.16°. It works best when the two
+        kept stars are far apart. Brightness is the weak part: bright stars come out bright (correlation 0.6 to 0.8),
+        but the overall level, copied from the calibration photo, can be 0.3 to 3.6 times off.
+    </p>
+    <figure class="wide"><img src="out_path/fig_regen.jpg" alt="erase and regenerate test" loading="lazy"></figure>
+
+    <!-- ================================================================== -->
+    <h2 id="gallery">6. Gallery</h2>
+    <p>
+        Five of our photos, two from Berkeley and three from near Yosemite. Pick one, drag the slider, and use
+        <em>Proof</em> to circle every real star the solver found and see the photo's pixels next to ours.
+    </p>
+    <div class="viewer" id="gallery-viewer"></div>
+
+    <!-- ================================================================== -->
+    <h2 id="extras">7. Star trails and the whole night</h2>
+    <p>
+        Once the camera is solved, the sky can be turned. Star trails re-project the stars at 90
+        moments over the two hours before the photo, through the same camera, so they circle the true celestial pole.
+        They only come out right if the camera is right. Use <em>Star trails</em> in the viewer above.
+    </p>
+    <p>
+        The whole night renders the same camera from sunset to sunrise, a frame every 12 minutes, with
+        the sun's position and a simple twilight model, so you can watch stars rise over the roofs and set behind them.
+        It is in each photo's viewer, under the proof. The moon isn't drawn yet, and the city stays as photographed.
+    </p>
+
+    <!-- ================================================================== -->
+    <h2 id="process">8. How the project evolved</h2>
+    <p>
+        The plan was to read the phone's sensors and render the sky they implied. A rough
+        first version, on a cloudy photo where only three stars survived, matched Sirius, Mirzam and ν² Canis Majoris
+        and put Orion in its true place.
+    </p>
+    <p>
+        We compared the sensors with a star solve on five photos.
+        Gravity was always within 1.6°, but the compass was up to 9.6° off, which moves Vega by about 400 pixels. That
+        pivoted the project: the sensors became a starting point, and locking onto the stars became the core.
+    </p>
+    <p>
+        On the moonlit Berkeley photo, the solver
+        accepted wood grain on a roof and a lit branch as "stars". That is why we built the sky mask, and with it the
+        same photo now matches 27 real stars.
+    </p>
+    <p>
+        We added the accuracy test (two stars are enough), the first full
+        render calibrated on a Yosemite photo, the erase-and-regenerate test, the Stellarium comparison, and a local web
+        demo.
+    </p>
+    <p>
+        Making it look right exposed new problems. The two-band blend we started with spread
+        the brick colour of the chimney about 16 pixels into the sky as a halo, so we replaced it with the
+        edge decontamination in Step 7. Clouds were left floating in the new sky, so the blend mask now covers them.
+        Our first cloud rule also removed unlit pine trees, so a cloud has to be brighter than the sky around it. We
+        added the held-out proof view, star trails and the whole-night time-lapse.
+    </p>
+
+    <!-- ================================================================== -->
+    <h2 id="limits">9. Limitations and future work</h2>
+    <ul>
+        <li>Power lines and very thin branches get lost in the sky mask. A learned
+            segmentation model, with our guided-filter edges on top, is the natural next step for the hardest photos.</li>
+        <li>If too few stars survive (we need about five clean matches), we fall back
+            to the phone's sensors and say so. The result is then a few degrees off, like the apps.</li>
+        <li>Star brightness comes from one calibration photo, not from each photo's own
+            exposure, and the erase-and-regenerate test shows the overall level can be well off. The phone's tone curve
+            also flattens brightness (about −0.17 in log brightness per magnitude instead of the physical −0.4).</li>
+        <li>We need the time, location and gravity reading from an iPhone original. Small
+            clock or GPS errors only turn the sky slightly and the star fit absorbs them; a missing location or a wrong
+            time zone can't be recovered.</li>
+        <li>The moon is not drawn yet, in either the photo or the time-lapse.</li>
+        <li>Our proposal planned a perceptual test, where viewers pick the real dark-sky
+            photo from our render of the same sky. We did not run it, so we have measured geometry carefully but not
+            realism.</li>
+    </ul>
+
+    <!-- ================================================================== -->
+    <h2 id="demo">10. Demo</h2>
+    <p>
+        The pipeline runs as a local web app: drop in a night photo, and about 40 seconds later you get the result with
+        the slider, constellation lines, sky mask, star trails, the proof view and, after about 35 more seconds, the
+        whole night. Everything runs on your own computer. The recording below is sped up 1.5×.
+    </p>
+    <figure class="wide"><video src="out_path/demo.mp4" controls muted playsinline preload="metadata"></video></figure>
+
+    <!-- ================================================================== -->
+    <h2 id="refs">11. References</h2>
+    <ul style="font-size:15px">
+        <li>F. Falchi et al., "The new world atlas of artificial night sky brightness," <em>Science Advances</em>, 2016.</li>
+        <li>T. Cohen, <em>Darkened Cities</em>, 2010–, Danziger Gallery.</li>
+        <li>D. Lang, D. W. Hogg, K. Mierle, M. Blanton, S. Roweis, "Astrometry.net: Blind astrometric calibration of
+            arbitrary astronomical images," <em>The Astronomical Journal</em>, 2010.</li>
+        <li>D. Hoffleit and W. H. Warren, <em>The Bright Star Catalogue</em>, 5th revised ed. (Yale).</li>
+        <li>ESA, <em>The Hipparcos and Tycho Catalogues</em>, 1997, via VizieR.</li>
+        <li>Milky Way: ESA/Gaia/DPAC all-sky map, CC BY-SA 3.0 IGO.</li>
+        <li>R. Achanta et al., "SLIC superpixels compared to state-of-the-art superpixel methods," <em>IEEE TPAMI</em>, 2012.</li>
+        <li>K. He, J. Sun, X. Tang, "Guided image filtering," <em>IEEE TPAMI</em>, 2013.</li>
+        <li>Stellarium, free open-source planetarium, stellarium.org.</li>
+        <li>SkySafari documentation, on compass accuracy.</li>
+    </ul>
+
+<script>
+// ====== the interactive viewer: before/after slider, toggles, proof and the whole night ======
+const base = "out_path/";
+const places = {
+    IMG_1074: "Berkeley, facing west", IMG_1079: "Berkeley, facing south-east, under the moon",
+    IMG_0422: "Near Yosemite, looking steeply up through Cygnus", IMG_0424: "Near Yosemite, looking steeply up toward Lyra",
+    IMG_0432: "Near Yosemite, facing north-east"
+};
+
+function el(tag, cls, html) {
+    const e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (html !== undefined) e.innerHTML = html;
+    return e;
+}
+
+function makeViewer(root, data, names, withPicker) {
+    let cur = null, mode = "sky", pos = 50, nightTimer = null, nightImgs = [];
+    root.innerHTML = "";
+    const picker = el("div", "picker");
+    if (withPicker) root.appendChild(picker);
+    const title = el("p", "sub");
+    root.appendChild(title);
+
+    const compare = el("div", "compare");
+    const afterImg = el("img"); afterImg.alt = "the photo with the true sky";
+    const beforeWrap = el("div", "before");
+    const beforeImg = el("img"); beforeImg.alt = "the photo as shot";
+    beforeWrap.appendChild(beforeImg);
+    const handle = el("div", "handle");
+    const tagL = el("div", "tag left", "As shot"), tagR = el("div", "tag right", "True sky");
+    compare.append(afterImg, beforeWrap, handle, tagL, tagR);
+    root.appendChild(compare);
+
+    const tools = el("div", "tools");
+    const buttons = {};
+    [["sky", "True sky"], ["lines", "Constellations"], ["trails", "Star trails (2 h)"], ["proof", "Proof: real stars"], ["mask", "Sky mask"]]
+        .forEach(([k, label]) => { const b = el("button", "", label); b.onclick = () => setMode(k); buttons[k] = b; tools.appendChild(b); });
+    root.appendChild(tools);
+    const legend = el("p", "legend hidden",
+        "<span style='color:#34c759'>○</span> a real star found in the photo &nbsp; <span style='color:#5ac8fa'>+</span> where we drew that catalogue star");
+    root.appendChild(legend);
+    const stats = el("div", "stats");
+    root.appendChild(stats);
+
+    const proofBox = el("div");
+    root.appendChild(proofBox);
+    const nightBox = el("div");
+    root.appendChild(nightBox);
+
+    function setPos(p) {
+        pos = Math.max(0, Math.min(100, p));
+        beforeWrap.style.clipPath = `inset(0 ${100 - pos}% 0 0)`;
+        handle.style.left = pos + "%";
+    }
+    let dragging = false;
+    const move = e => { const r = compare.getBoundingClientRect(); setPos((e.clientX - r.left) / r.width * 100); };
+    compare.addEventListener("pointerdown", e => { e.preventDefault(); dragging = true; compare.setPointerCapture(e.pointerId); move(e); });
+    compare.addEventListener("pointermove", e => dragging && move(e));
+    ["pointerup", "pointercancel", "lostpointercapture"].forEach(ev => compare.addEventListener(ev, () => dragging = false));
+
+    function setMode(m) {
+        const f = cur.files;
+        mode = m;
+        const d = base + cur.name + "/";
+        if (m === "proof") {
+            beforeImg.src = d + f.proof_before; afterImg.src = d + f.proof_after;
+        } else {
+            beforeImg.src = d + (m === "mask" ? f.mask : f.before);
+            afterImg.src = d + (m === "lines" ? f.lines : m === "trails" ? f.trails : f.after);
+        }
+        tagR.textContent = m === "trails" ? "2 hours of trails" : m === "proof" ? "Our stars" : "True sky";
+        tagL.textContent = m === "mask" ? "Sky mask" : m === "proof" ? "Stars found" : "As shot";
+        legend.classList.toggle("hidden", m !== "proof");
+        Object.entries(buttons).forEach(([k, b]) => b.classList.toggle("on", k === m));
+    }
+
+    function drawProof(p) {
+        proofBox.innerHTML = "";
+        if (!p) return;
+        proofBox.appendChild(el("h4", "", "Is this the real sky, or just a pretty one?"));
+        proofBox.appendChild(el("p", "sub", `The ${p.stars} real stars found in this photo, next to the same stars in our sky.`));
+        const big = el("div", "big");
+        [[`${p.stars}`, "real stars in the photo matched to catalogue stars"],
+         [`${p.apart_px.toFixed(1)} px`, `median distance between each real star and our drawn star (${p.apart_deg.toFixed(2)}°)`],
+         [`${p.held_out_px.toFixed(1)} px`, `median miss when each star is predicted from the others only, ${Math.round(p.held_out_within_10px * 100)}% within 10 px`]]
+            .forEach(([b, s]) => big.appendChild(el("div", "", `<b>${b}</b><span>${s}</span>`)));
+        proofBox.appendChild(big);
+        const z = el("img", "zooms"); z.loading = "lazy"; z.alt = "the same stars in the photo and in our sky, side by side";
+        z.src = base + cur.name + "/" + cur.files.zooms;
+        proofBox.appendChild(z);
+    }
+
+    function drawNight(n) {
+        clearInterval(nightTimer); nightTimer = null;
+        nightBox.innerHTML = "";
+        if (!n) return;
+        nightBox.appendChild(el("h4", "", "The whole night over this scene"));
+        nightBox.appendChild(el("p", "sub", "The same camera from sunset to sunrise, a frame every 12 minutes. The moon isn't drawn, and the city stays as photographed."));
+        const view = el("div", "nightview");
+        const img = el("img"); img.alt = "the sky over the photo at the chosen time";
+        const clock = el("div", "clock", "<span></span><small></small>");
+        view.append(img, clock);
+        const ctl = el("div", "nightctl");
+        const play = el("button", "", "▶ Play");
+        const track = el("div", "track");
+        const mark = el("span", "mark", "▼ the photo");
+        const slider = el("input"); slider.type = "range"; slider.min = 0; slider.max = n.frames.length - 1; slider.value = n.photo;
+        const ends = el("div", "ends", `<span>${n.start}</span><span>${n.end}</span>`);
+        mark.style.left = (100 * n.photo / (n.frames.length - 1)) + "%";
+        track.append(mark, slider, ends);
+        ctl.append(play, track);
+        nightBox.append(view, ctl);
+        const d = base + cur.name + "/";
+        nightImgs = n.frames.map(() => null);
+        const show = i => {
+            if (!nightImgs[i]) { nightImgs[i] = new Image(); nightImgs[i].src = d + n.frames[i].file; }
+            img.src = nightImgs[i].src;
+            const f = n.frames[i];
+            clock.firstChild.textContent = f.time + (i === n.photo ? " · the photo" : "");
+            clock.lastChild.textContent = `${f.phase}, sun ${Math.abs(f.sun).toFixed(0)}° ${f.sun < 0 ? "below" : "above"} the horizon`;
+        };
+        //preload the rest only once someone starts playing or scrubbing
+        const preload = () => n.frames.forEach((_, i) => { if (!nightImgs[i]) { nightImgs[i] = new Image(); nightImgs[i].src = d + n.frames[i].file; } });
+        slider.addEventListener("input", () => { stop(); preload(); show(Number(slider.value)); });
+        const stop = () => { clearInterval(nightTimer); nightTimer = null; play.textContent = "▶ Play"; };
+        play.onclick = () => {
+            if (nightTimer) return stop();
+            preload();
+            play.textContent = "❚❚ Pause";
+            nightTimer = setInterval(() => { slider.value = (Number(slider.value) + 1) % n.frames.length; show(Number(slider.value)); }, 120);
+        };
+        show(n.photo);
+    }
+
+    function load(name) {
+        cur = data[name];
+        title.textContent = places[name] || name;
+        stats.innerHTML = Object.entries(cur.stats).map(([k, v]) => `<div class="stat"><div>${k}</div><div>${v}</div></div>`).join("");
+        ["trails", "proof"].forEach(k => buttons[k].classList.toggle("hidden", !cur.files[k === "proof" ? "proof_before" : k]));
+        setMode("sky");
+        setPos(50);
+        if (withPicker) { drawProof(cur.proof); drawNight(cur.night); }
+        [...picker.children].forEach(b => b.classList.toggle("on", b.dataset.n === name));
+    }
+
+    if (withPicker) {
+        names.forEach(n => {
+            const b = el("button"); b.dataset.n = n; b.title = places[n] || n;
+            const im = el("img"); im.src = base + n + "/" + data[n].files.before; im.alt = places[n] || n; im.loading = "lazy";
+            b.appendChild(im); b.onclick = () => load(n); picker.appendChild(b);
+        });
+    }
+    load(names[0]);
+}
+
+fetch(base + "gallery.json").then(r => r.json()).then(data => {
+    const order = ["IMG_1074", "IMG_1079", "IMG_0422", "IMG_0424", "IMG_0432"].filter(n => data[n]);
+    makeViewer(document.getElementById("hero"), data, ["IMG_1074"], false);
+    makeViewer(document.getElementById("gallery-viewer"), data, order, true);
+}).catch(() => {
+    ["hero", "gallery-viewer"].forEach(id => document.getElementById(id).textContent =
+        "The interactive viewer needs the page to be served over http (it loads out_path/gallery.json).");
+});
+</script>
+</body>
+</html>

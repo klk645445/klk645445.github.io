@@ -1,0 +1,2154 @@
+{
+ "IMG_1074": {
+  "name": "IMG_1074",
+  "files": {
+   "before": "before.jpg",
+   "mask": "mask.jpg",
+   "after": "after.jpg",
+   "lines": "lines.jpg",
+   "trails": "trails.jpg",
+   "proof_before": "proof_before.jpg",
+   "proof_after": "proof_after.jpg",
+   "zooms": "zooms.jpg"
+  },
+  "stats": {
+   "Taken": "2026-11-18 18:58 (local time)",
+   "Sky in frame": "82%",
+   "Stars matched": "49",
+   "Star fit error": "0.07\u00b0",
+   "Phone sensors were off by": "2.7\u00b0",
+   "Camera facing": "west, 50\u00b0 up"
+  },
+  "proof": {
+   "stars": 49,
+   "shown": 8,
+   "apart_px": 2.5812293995385365,
+   "apart_deg": 0.052204208092005065,
+   "held_out_px": 2.675329821560316,
+   "held_out_deg": 0.054107346965926416,
+   "held_out_within_10px": 1.0
+  },
+  "warning": null,
+  "night": {
+   "frames": [
+    {
+     "file": "night/n000.jpg",
+     "time": "5:10 PM",
+     "sun": -3.3,
+     "phase": "civil twilight"
+    },
+    {
+     "file": "night/n001.jpg",
+     "time": "5:22 PM",
+     "sun": -5.8,
+     "phase": "civil twilight"
+    },
+    {
+     "file": "night/n002.jpg",
+     "time": "5:34 PM",
+     "sun": -8.1,
+     "phase": "nautical twilight"
+    },
+    {
+     "file": "night/n003.jpg",
+     "time": "5:46 PM",
+     "sun": -10.4,
+     "phase": "nautical twilight"
+    },
+    {
+     "file": "night/n004.jpg",
+     "time": "5:58 PM",
+     "sun": -12.6,
+     "phase": "astronomical twilight"
+    },
+    {
+     "file": "night/n005.jpg",
+     "time": "6:10 PM",
+     "sun": -14.9,
+     "phase": "astronomical twilight"
+    },
+    {
+     "file": "night/n006.jpg",
+     "time": "6:22 PM",
+     "sun": -17.2,
+     "phase": "astronomical twilight"
+    },
+    {
+     "file": "night/n007.jpg",
+     "time": "6:34 PM",
+     "sun": -19.6,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n008.jpg",
+     "time": "6:46 PM",
+     "sun": -21.9,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n009.jpg",
+     "time": "6:58 PM",
+     "sun": -24.2,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n010.jpg",
+     "time": "7:10 PM",
+     "sun": -26.6,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n011.jpg",
+     "time": "7:22 PM",
+     "sun": -29.0,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n012.jpg",
+     "time": "7:34 PM",
+     "sun": -31.3,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n013.jpg",
+     "time": "7:46 PM",
+     "sun": -33.7,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n014.jpg",
+     "time": "7:58 PM",
+     "sun": -36.0,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n015.jpg",
+     "time": "8:10 PM",
+     "sun": -38.4,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n016.jpg",
+     "time": "8:22 PM",
+     "sun": -40.8,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n017.jpg",
+     "time": "8:34 PM",
+     "sun": -43.1,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n018.jpg",
+     "time": "8:46 PM",
+     "sun": -45.4,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n019.jpg",
+     "time": "8:58 PM",
+     "sun": -47.8,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n020.jpg",
+     "time": "9:10 PM",
+     "sun": -50.1,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n021.jpg",
+     "time": "9:22 PM",
+     "sun": -52.3,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n022.jpg",
+     "time": "9:34 PM",
+     "sun": -54.5,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n023.jpg",
+     "time": "9:46 PM",
+     "sun": -56.7,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n024.jpg",
+     "time": "9:58 PM",
+     "sun": -58.9,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n025.jpg",
+     "time": "10:10 PM",
+     "sun": -60.9,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n026.jpg",
+     "time": "10:22 PM",
+     "sun": -62.9,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n027.jpg",
+     "time": "10:34 PM",
+     "sun": -64.7,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n028.jpg",
+     "time": "10:46 PM",
+     "sun": -66.4,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n029.jpg",
+     "time": "10:58 PM",
+     "sun": -68.0,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n030.jpg",
+     "time": "11:10 PM",
+     "sun": -69.3,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n031.jpg",
+     "time": "11:22 PM",
+     "sun": -70.3,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n032.jpg",
+     "time": "11:34 PM",
+     "sun": -71.1,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n033.jpg",
+     "time": "11:46 PM",
+     "sun": -71.5,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n034.jpg",
+     "time": "11:58 PM",
+     "sun": -71.6,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n035.jpg",
+     "time": "12:10 AM",
+     "sun": -71.3,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n036.jpg",
+     "time": "12:22 AM",
+     "sun": -70.6,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n037.jpg",
+     "time": "12:34 AM",
+     "sun": -69.7,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n038.jpg",
+     "time": "12:46 AM",
+     "sun": -68.4,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n039.jpg",
+     "time": "12:58 AM",
+     "sun": -66.9,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n040.jpg",
+     "time": "1:10 AM",
+     "sun": -65.3,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n041.jpg",
+     "time": "1:22 AM",
+     "sun": -63.5,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n042.jpg",
+     "time": "1:34 AM",
+     "sun": -61.6,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n043.jpg",
+     "time": "1:46 AM",
+     "sun": -59.5,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n044.jpg",
+     "time": "1:58 AM",
+     "sun": -57.4,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n045.jpg",
+     "time": "2:10 AM",
+     "sun": -55.3,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n046.jpg",
+     "time": "2:22 AM",
+     "sun": -53.1,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n047.jpg",
+     "time": "2:34 AM",
+     "sun": -50.8,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n048.jpg",
+     "time": "2:46 AM",
+     "sun": -48.5,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n049.jpg",
+     "time": "2:58 AM",
+     "sun": -46.2,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n050.jpg",
+     "time": "3:10 AM",
+     "sun": -43.9,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n051.jpg",
+     "time": "3:22 AM",
+     "sun": -41.5,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n052.jpg",
+     "time": "3:34 AM",
+     "sun": -39.2,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n053.jpg",
+     "time": "3:46 AM",
+     "sun": -36.8,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n054.jpg",
+     "time": "3:58 AM",
+     "sun": -34.5,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n055.jpg",
+     "time": "4:10 AM",
+     "sun": -32.1,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n056.jpg",
+     "time": "4:22 AM",
+     "sun": -29.7,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n057.jpg",
+     "time": "4:34 AM",
+     "sun": -27.4,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n058.jpg",
+     "time": "4:46 AM",
+     "sun": -25.0,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n059.jpg",
+     "time": "4:58 AM",
+     "sun": -22.7,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n060.jpg",
+     "time": "5:10 AM",
+     "sun": -20.3,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n061.jpg",
+     "time": "5:22 AM",
+     "sun": -18.0,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n062.jpg",
+     "time": "5:34 AM",
+     "sun": -15.7,
+     "phase": "astronomical twilight"
+    },
+    {
+     "file": "night/n063.jpg",
+     "time": "5:46 AM",
+     "sun": -13.4,
+     "phase": "astronomical twilight"
+    },
+    {
+     "file": "night/n064.jpg",
+     "time": "5:58 AM",
+     "sun": -11.2,
+     "phase": "nautical twilight"
+    },
+    {
+     "file": "night/n065.jpg",
+     "time": "6:10 AM",
+     "sun": -8.9,
+     "phase": "nautical twilight"
+    },
+    {
+     "file": "night/n066.jpg",
+     "time": "6:22 AM",
+     "sun": -6.6,
+     "phase": "nautical twilight"
+    },
+    {
+     "file": "night/n067.jpg",
+     "time": "6:34 AM",
+     "sun": -4.3,
+     "phase": "civil twilight"
+    },
+    {
+     "file": "night/n068.jpg",
+     "time": "6:46 AM",
+     "sun": -1.4,
+     "phase": "civil twilight"
+    }
+   ],
+   "photo": 9,
+   "start": "5:10 PM",
+   "end": "6:46 AM"
+  }
+ },
+ "IMG_1079": {
+  "name": "IMG_1079",
+  "files": {
+   "before": "before.jpg",
+   "mask": "mask.jpg",
+   "after": "after.jpg",
+   "lines": "lines.jpg",
+   "trails": "trails.jpg",
+   "proof_before": "proof_before.jpg",
+   "proof_after": "proof_after.jpg",
+   "zooms": "zooms.jpg"
+  },
+  "stats": {
+   "Taken": "2026-11-18 19:18 (local time)",
+   "Sky in frame": "74%",
+   "Stars matched": "27",
+   "Star fit error": "0.06\u00b0",
+   "Phone sensors were off by": "1.0\u00b0",
+   "Camera facing": "south-east, 47\u00b0 up"
+  },
+  "proof": {
+   "stars": 27,
+   "shown": 8,
+   "apart_px": 1.8942663059259353,
+   "apart_deg": 0.03829973254550707,
+   "held_out_px": 1.9916260779459234,
+   "held_out_deg": 0.04026822726950228,
+   "held_out_within_10px": 1.0
+  },
+  "warning": null,
+  "night": {
+   "frames": [
+    {
+     "file": "night/n000.jpg",
+     "time": "5:06 PM",
+     "sun": -2.2,
+     "phase": "civil twilight"
+    },
+    {
+     "file": "night/n001.jpg",
+     "time": "5:18 PM",
+     "sun": -5.0,
+     "phase": "civil twilight"
+    },
+    {
+     "file": "night/n002.jpg",
+     "time": "5:30 PM",
+     "sun": -7.3,
+     "phase": "nautical twilight"
+    },
+    {
+     "file": "night/n003.jpg",
+     "time": "5:42 PM",
+     "sun": -9.5,
+     "phase": "nautical twilight"
+    },
+    {
+     "file": "night/n004.jpg",
+     "time": "5:54 PM",
+     "sun": -11.8,
+     "phase": "nautical twilight"
+    },
+    {
+     "file": "night/n005.jpg",
+     "time": "6:06 PM",
+     "sun": -14.1,
+     "phase": "astronomical twilight"
+    },
+    {
+     "file": "night/n006.jpg",
+     "time": "6:18 PM",
+     "sun": -16.4,
+     "phase": "astronomical twilight"
+    },
+    {
+     "file": "night/n007.jpg",
+     "time": "6:30 PM",
+     "sun": -18.7,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n008.jpg",
+     "time": "6:42 PM",
+     "sun": -21.0,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n009.jpg",
+     "time": "6:54 PM",
+     "sun": -23.4,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n010.jpg",
+     "time": "7:06 PM",
+     "sun": -25.7,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n011.jpg",
+     "time": "7:18 PM",
+     "sun": -28.1,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n012.jpg",
+     "time": "7:30 PM",
+     "sun": -30.4,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n013.jpg",
+     "time": "7:42 PM",
+     "sun": -32.8,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n014.jpg",
+     "time": "7:54 PM",
+     "sun": -35.2,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n015.jpg",
+     "time": "8:06 PM",
+     "sun": -37.5,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n016.jpg",
+     "time": "8:18 PM",
+     "sun": -39.9,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n017.jpg",
+     "time": "8:30 PM",
+     "sun": -42.3,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n018.jpg",
+     "time": "8:42 PM",
+     "sun": -44.6,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n019.jpg",
+     "time": "8:54 PM",
+     "sun": -46.9,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n020.jpg",
+     "time": "9:06 PM",
+     "sun": -49.2,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n021.jpg",
+     "time": "9:18 PM",
+     "sun": -51.5,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n022.jpg",
+     "time": "9:30 PM",
+     "sun": -53.7,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n023.jpg",
+     "time": "9:42 PM",
+     "sun": -55.9,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n024.jpg",
+     "time": "9:54 PM",
+     "sun": -58.1,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n025.jpg",
+     "time": "10:06 PM",
+     "sun": -60.2,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n026.jpg",
+     "time": "10:18 PM",
+     "sun": -62.2,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n027.jpg",
+     "time": "10:30 PM",
+     "sun": -64.1,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n028.jpg",
+     "time": "10:42 PM",
+     "sun": -65.8,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n029.jpg",
+     "time": "10:54 PM",
+     "sun": -67.4,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n030.jpg",
+     "time": "11:06 PM",
+     "sun": -68.8,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n031.jpg",
+     "time": "11:18 PM",
+     "sun": -70.0,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n032.jpg",
+     "time": "11:30 PM",
+     "sun": -70.9,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n033.jpg",
+     "time": "11:42 PM",
+     "sun": -71.4,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n034.jpg",
+     "time": "11:54 PM",
+     "sun": -71.6,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n035.jpg",
+     "time": "12:06 AM",
+     "sun": -71.4,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n036.jpg",
+     "time": "12:18 AM",
+     "sun": -70.9,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n037.jpg",
+     "time": "12:30 AM",
+     "sun": -70.1,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n038.jpg",
+     "time": "12:42 AM",
+     "sun": -68.9,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n039.jpg",
+     "time": "12:54 AM",
+     "sun": -67.5,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n040.jpg",
+     "time": "1:06 AM",
+     "sun": -65.9,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n041.jpg",
+     "time": "1:18 AM",
+     "sun": -64.2,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n042.jpg",
+     "time": "1:30 AM",
+     "sun": -62.3,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n043.jpg",
+     "time": "1:42 AM",
+     "sun": -60.3,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n044.jpg",
+     "time": "1:54 AM",
+     "sun": -58.2,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n045.jpg",
+     "time": "2:06 AM",
+     "sun": -56.1,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n046.jpg",
+     "time": "2:18 AM",
+     "sun": -53.9,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n047.jpg",
+     "time": "2:30 AM",
+     "sun": -51.6,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n048.jpg",
+     "time": "2:42 AM",
+     "sun": -49.4,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n049.jpg",
+     "time": "2:54 AM",
+     "sun": -47.1,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n050.jpg",
+     "time": "3:06 AM",
+     "sun": -44.7,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n051.jpg",
+     "time": "3:18 AM",
+     "sun": -42.4,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n052.jpg",
+     "time": "3:30 AM",
+     "sun": -40.1,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n053.jpg",
+     "time": "3:42 AM",
+     "sun": -37.7,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n054.jpg",
+     "time": "3:54 AM",
+     "sun": -35.3,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n055.jpg",
+     "time": "4:06 AM",
+     "sun": -33.0,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n056.jpg",
+     "time": "4:18 AM",
+     "sun": -30.6,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n057.jpg",
+     "time": "4:30 AM",
+     "sun": -28.2,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n058.jpg",
+     "time": "4:42 AM",
+     "sun": -25.9,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n059.jpg",
+     "time": "4:54 AM",
+     "sun": -23.5,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n060.jpg",
+     "time": "5:06 AM",
+     "sun": -21.2,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n061.jpg",
+     "time": "5:18 AM",
+     "sun": -18.9,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n062.jpg",
+     "time": "5:30 AM",
+     "sun": -16.6,
+     "phase": "astronomical twilight"
+    },
+    {
+     "file": "night/n063.jpg",
+     "time": "5:42 AM",
+     "sun": -14.3,
+     "phase": "astronomical twilight"
+    },
+    {
+     "file": "night/n064.jpg",
+     "time": "5:54 AM",
+     "sun": -12.0,
+     "phase": "nautical twilight"
+    },
+    {
+     "file": "night/n065.jpg",
+     "time": "6:06 AM",
+     "sun": -9.7,
+     "phase": "nautical twilight"
+    },
+    {
+     "file": "night/n066.jpg",
+     "time": "6:18 AM",
+     "sun": -7.5,
+     "phase": "nautical twilight"
+    },
+    {
+     "file": "night/n067.jpg",
+     "time": "6:30 AM",
+     "sun": -4.9,
+     "phase": "civil twilight"
+    },
+    {
+     "file": "night/n068.jpg",
+     "time": "6:42 AM",
+     "sun": -2.4,
+     "phase": "civil twilight"
+    }
+   ],
+   "photo": 11,
+   "start": "5:06 PM",
+   "end": "6:42 AM"
+  }
+ },
+ "IMG_0422": {
+  "name": "IMG_0422",
+  "files": {
+   "before": "before.jpg",
+   "mask": "mask.jpg",
+   "after": "after.jpg",
+   "lines": "lines.jpg",
+   "trails": "trails.jpg",
+   "proof_before": "proof_before.jpg",
+   "proof_after": "proof_after.jpg",
+   "zooms": "zooms.jpg"
+  },
+  "stats": {
+   "Taken": "2026-10-16 20:54 (local time)",
+   "Sky in frame": "61%",
+   "Stars matched": "41",
+   "Star fit error": "0.08\u00b0",
+   "Phone sensors were off by": "32.4\u00b0",
+   "Camera facing": "south-west, 74\u00b0 up"
+  },
+  "proof": {
+   "stars": 41,
+   "shown": 8,
+   "apart_px": 3.6160229028683775,
+   "apart_deg": 0.07285045212753874,
+   "held_out_px": 3.7095735130917498,
+   "held_out_deg": 0.07473517587919798,
+   "held_out_within_10px": 1.0
+  },
+  "warning": null,
+  "night": {
+   "frames": [
+    {
+     "file": "night/n000.jpg",
+     "time": "6:30 PM",
+     "sun": -2.0,
+     "phase": "civil twilight"
+    },
+    {
+     "file": "night/n001.jpg",
+     "time": "6:42 PM",
+     "sun": -5.0,
+     "phase": "civil twilight"
+    },
+    {
+     "file": "night/n002.jpg",
+     "time": "6:54 PM",
+     "sun": -7.4,
+     "phase": "nautical twilight"
+    },
+    {
+     "file": "night/n003.jpg",
+     "time": "7:06 PM",
+     "sun": -9.8,
+     "phase": "nautical twilight"
+    },
+    {
+     "file": "night/n004.jpg",
+     "time": "7:18 PM",
+     "sun": -12.2,
+     "phase": "astronomical twilight"
+    },
+    {
+     "file": "night/n005.jpg",
+     "time": "7:30 PM",
+     "sun": -14.6,
+     "phase": "astronomical twilight"
+    },
+    {
+     "file": "night/n006.jpg",
+     "time": "7:42 PM",
+     "sun": -16.9,
+     "phase": "astronomical twilight"
+    },
+    {
+     "file": "night/n007.jpg",
+     "time": "7:54 PM",
+     "sun": -19.3,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n008.jpg",
+     "time": "8:06 PM",
+     "sun": -21.7,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n009.jpg",
+     "time": "8:18 PM",
+     "sun": -24.0,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n010.jpg",
+     "time": "8:30 PM",
+     "sun": -26.4,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n011.jpg",
+     "time": "8:42 PM",
+     "sun": -28.7,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n012.jpg",
+     "time": "8:54 PM",
+     "sun": -31.1,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n013.jpg",
+     "time": "9:06 PM",
+     "sun": -33.4,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n014.jpg",
+     "time": "9:18 PM",
+     "sun": -35.6,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n015.jpg",
+     "time": "9:30 PM",
+     "sun": -37.9,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n016.jpg",
+     "time": "9:42 PM",
+     "sun": -40.1,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n017.jpg",
+     "time": "9:54 PM",
+     "sun": -42.3,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n018.jpg",
+     "time": "10:06 PM",
+     "sun": -44.4,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n019.jpg",
+     "time": "10:18 PM",
+     "sun": -46.5,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n020.jpg",
+     "time": "10:30 PM",
+     "sun": -48.5,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n021.jpg",
+     "time": "10:42 PM",
+     "sun": -50.4,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n022.jpg",
+     "time": "10:54 PM",
+     "sun": -52.3,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n023.jpg",
+     "time": "11:06 PM",
+     "sun": -54.0,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n024.jpg",
+     "time": "11:18 PM",
+     "sun": -55.6,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n025.jpg",
+     "time": "11:30 PM",
+     "sun": -57.1,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n026.jpg",
+     "time": "11:42 PM",
+     "sun": -58.4,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n027.jpg",
+     "time": "11:54 PM",
+     "sun": -59.5,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n028.jpg",
+     "time": "12:06 AM",
+     "sun": -60.4,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n029.jpg",
+     "time": "12:18 AM",
+     "sun": -61.1,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n030.jpg",
+     "time": "12:30 AM",
+     "sun": -61.6,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n031.jpg",
+     "time": "12:42 AM",
+     "sun": -61.7,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n032.jpg",
+     "time": "12:54 AM",
+     "sun": -61.7,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n033.jpg",
+     "time": "1:06 AM",
+     "sun": -61.4,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n034.jpg",
+     "time": "1:18 AM",
+     "sun": -60.8,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n035.jpg",
+     "time": "1:30 AM",
+     "sun": -60.0,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n036.jpg",
+     "time": "1:42 AM",
+     "sun": -59.0,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n037.jpg",
+     "time": "1:54 AM",
+     "sun": -57.8,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n038.jpg",
+     "time": "2:06 AM",
+     "sun": -56.4,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n039.jpg",
+     "time": "2:18 AM",
+     "sun": -54.8,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n040.jpg",
+     "time": "2:30 AM",
+     "sun": -53.2,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n041.jpg",
+     "time": "2:42 AM",
+     "sun": -51.4,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n042.jpg",
+     "time": "2:54 AM",
+     "sun": -49.5,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n043.jpg",
+     "time": "3:06 AM",
+     "sun": -47.5,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n044.jpg",
+     "time": "3:18 AM",
+     "sun": -45.5,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n045.jpg",
+     "time": "3:30 AM",
+     "sun": -43.4,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n046.jpg",
+     "time": "3:42 AM",
+     "sun": -41.2,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n047.jpg",
+     "time": "3:54 AM",
+     "sun": -39.1,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n048.jpg",
+     "time": "4:06 AM",
+     "sun": -36.8,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n049.jpg",
+     "time": "4:18 AM",
+     "sun": -34.6,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n050.jpg",
+     "time": "4:30 AM",
+     "sun": -32.3,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n051.jpg",
+     "time": "4:42 AM",
+     "sun": -29.9,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n052.jpg",
+     "time": "4:54 AM",
+     "sun": -27.6,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n053.jpg",
+     "time": "5:06 AM",
+     "sun": -25.3,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n054.jpg",
+     "time": "5:18 AM",
+     "sun": -22.9,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n055.jpg",
+     "time": "5:30 AM",
+     "sun": -20.5,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n056.jpg",
+     "time": "5:42 AM",
+     "sun": -18.2,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n057.jpg",
+     "time": "5:54 AM",
+     "sun": -15.8,
+     "phase": "astronomical twilight"
+    },
+    {
+     "file": "night/n058.jpg",
+     "time": "6:06 AM",
+     "sun": -13.4,
+     "phase": "astronomical twilight"
+    },
+    {
+     "file": "night/n059.jpg",
+     "time": "6:18 AM",
+     "sun": -11.1,
+     "phase": "nautical twilight"
+    },
+    {
+     "file": "night/n060.jpg",
+     "time": "6:30 AM",
+     "sun": -8.7,
+     "phase": "nautical twilight"
+    },
+    {
+     "file": "night/n061.jpg",
+     "time": "6:42 AM",
+     "sun": -6.3,
+     "phase": "nautical twilight"
+    },
+    {
+     "file": "night/n062.jpg",
+     "time": "6:54 AM",
+     "sun": -3.7,
+     "phase": "civil twilight"
+    }
+   ],
+   "photo": 12,
+   "start": "6:30 PM",
+   "end": "6:54 AM"
+  }
+ },
+ "IMG_0424": {
+  "name": "IMG_0424",
+  "files": {
+   "before": "before.jpg",
+   "mask": "mask.jpg",
+   "after": "after.jpg",
+   "lines": "lines.jpg",
+   "trails": "trails.jpg",
+   "proof_before": "proof_before.jpg",
+   "proof_after": "proof_after.jpg",
+   "zooms": "zooms.jpg"
+  },
+  "stats": {
+   "Taken": "2026-10-16 20:55 (local time)",
+   "Sky in frame": "72%",
+   "Stars matched": "44",
+   "Star fit error": "0.07\u00b0",
+   "Phone sensors were off by": "68.1\u00b0",
+   "Camera facing": "north-west, 56\u00b0 up"
+  },
+  "proof": {
+   "stars": 44,
+   "shown": 8,
+   "apart_px": 2.071884727356266,
+   "apart_deg": 0.042003952739977556,
+   "held_out_px": 2.1516557976120296,
+   "held_out_deg": 0.04362117604434354,
+   "held_out_within_10px": 1.0
+  },
+  "warning": null,
+  "night": {
+   "frames": [
+    {
+     "file": "night/n000.jpg",
+     "time": "6:31 PM",
+     "sun": -2.4,
+     "phase": "civil twilight"
+    },
+    {
+     "file": "night/n001.jpg",
+     "time": "6:43 PM",
+     "sun": -5.3,
+     "phase": "civil twilight"
+    },
+    {
+     "file": "night/n002.jpg",
+     "time": "6:55 PM",
+     "sun": -7.7,
+     "phase": "nautical twilight"
+    },
+    {
+     "file": "night/n003.jpg",
+     "time": "7:07 PM",
+     "sun": -10.1,
+     "phase": "nautical twilight"
+    },
+    {
+     "file": "night/n004.jpg",
+     "time": "7:19 PM",
+     "sun": -12.5,
+     "phase": "astronomical twilight"
+    },
+    {
+     "file": "night/n005.jpg",
+     "time": "7:31 PM",
+     "sun": -14.8,
+     "phase": "astronomical twilight"
+    },
+    {
+     "file": "night/n006.jpg",
+     "time": "7:43 PM",
+     "sun": -17.2,
+     "phase": "astronomical twilight"
+    },
+    {
+     "file": "night/n007.jpg",
+     "time": "7:55 PM",
+     "sun": -19.6,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n008.jpg",
+     "time": "8:07 PM",
+     "sun": -22.0,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n009.jpg",
+     "time": "8:19 PM",
+     "sun": -24.3,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n010.jpg",
+     "time": "8:31 PM",
+     "sun": -26.7,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n011.jpg",
+     "time": "8:43 PM",
+     "sun": -29.0,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n012.jpg",
+     "time": "8:55 PM",
+     "sun": -31.3,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n013.jpg",
+     "time": "9:07 PM",
+     "sun": -33.6,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n014.jpg",
+     "time": "9:19 PM",
+     "sun": -35.9,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n015.jpg",
+     "time": "9:31 PM",
+     "sun": -38.2,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n016.jpg",
+     "time": "9:43 PM",
+     "sun": -40.4,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n017.jpg",
+     "time": "9:55 PM",
+     "sun": -42.6,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n018.jpg",
+     "time": "10:07 PM",
+     "sun": -44.7,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n019.jpg",
+     "time": "10:19 PM",
+     "sun": -46.7,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n020.jpg",
+     "time": "10:31 PM",
+     "sun": -48.7,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n021.jpg",
+     "time": "10:43 PM",
+     "sun": -50.7,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n022.jpg",
+     "time": "10:55 PM",
+     "sun": -52.5,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n023.jpg",
+     "time": "11:07 PM",
+     "sun": -54.2,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n024.jpg",
+     "time": "11:19 PM",
+     "sun": -55.8,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n025.jpg",
+     "time": "11:31 PM",
+     "sun": -57.2,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n026.jpg",
+     "time": "11:43 PM",
+     "sun": -58.5,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n027.jpg",
+     "time": "11:55 PM",
+     "sun": -59.6,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n028.jpg",
+     "time": "12:07 AM",
+     "sun": -60.5,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n029.jpg",
+     "time": "12:19 AM",
+     "sun": -61.2,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n030.jpg",
+     "time": "12:31 AM",
+     "sun": -61.6,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n031.jpg",
+     "time": "12:43 AM",
+     "sun": -61.8,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n032.jpg",
+     "time": "12:55 AM",
+     "sun": -61.7,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n033.jpg",
+     "time": "1:07 AM",
+     "sun": -61.3,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n034.jpg",
+     "time": "1:19 AM",
+     "sun": -60.7,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n035.jpg",
+     "time": "1:31 AM",
+     "sun": -59.9,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n036.jpg",
+     "time": "1:43 AM",
+     "sun": -58.8,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n037.jpg",
+     "time": "1:55 AM",
+     "sun": -57.6,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n038.jpg",
+     "time": "2:07 AM",
+     "sun": -56.2,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n039.jpg",
+     "time": "2:19 AM",
+     "sun": -54.6,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n040.jpg",
+     "time": "2:31 AM",
+     "sun": -53.0,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n041.jpg",
+     "time": "2:43 AM",
+     "sun": -51.2,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n042.jpg",
+     "time": "2:55 AM",
+     "sun": -49.3,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n043.jpg",
+     "time": "3:07 AM",
+     "sun": -47.3,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n044.jpg",
+     "time": "3:19 AM",
+     "sun": -45.2,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n045.jpg",
+     "time": "3:31 AM",
+     "sun": -43.1,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n046.jpg",
+     "time": "3:43 AM",
+     "sun": -41.0,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n047.jpg",
+     "time": "3:55 AM",
+     "sun": -38.8,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n048.jpg",
+     "time": "4:07 AM",
+     "sun": -36.5,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n049.jpg",
+     "time": "4:19 AM",
+     "sun": -34.3,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n050.jpg",
+     "time": "4:31 AM",
+     "sun": -32.0,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n051.jpg",
+     "time": "4:43 AM",
+     "sun": -29.7,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n052.jpg",
+     "time": "4:55 AM",
+     "sun": -27.3,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n053.jpg",
+     "time": "5:07 AM",
+     "sun": -25.0,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n054.jpg",
+     "time": "5:19 AM",
+     "sun": -22.6,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n055.jpg",
+     "time": "5:31 AM",
+     "sun": -20.3,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n056.jpg",
+     "time": "5:43 AM",
+     "sun": -17.9,
+     "phase": "astronomical twilight"
+    },
+    {
+     "file": "night/n057.jpg",
+     "time": "5:55 AM",
+     "sun": -15.5,
+     "phase": "astronomical twilight"
+    },
+    {
+     "file": "night/n058.jpg",
+     "time": "6:07 AM",
+     "sun": -13.2,
+     "phase": "astronomical twilight"
+    },
+    {
+     "file": "night/n059.jpg",
+     "time": "6:19 AM",
+     "sun": -10.8,
+     "phase": "nautical twilight"
+    },
+    {
+     "file": "night/n060.jpg",
+     "time": "6:31 AM",
+     "sun": -8.4,
+     "phase": "nautical twilight"
+    },
+    {
+     "file": "night/n061.jpg",
+     "time": "6:43 AM",
+     "sun": -6.0,
+     "phase": "nautical twilight"
+    },
+    {
+     "file": "night/n062.jpg",
+     "time": "6:55 AM",
+     "sun": -3.3,
+     "phase": "civil twilight"
+    }
+   ],
+   "photo": 12,
+   "start": "6:31 PM",
+   "end": "6:55 AM"
+  }
+ },
+ "IMG_0432": {
+  "name": "IMG_0432",
+  "files": {
+   "before": "before.jpg",
+   "mask": "mask.jpg",
+   "after": "after.jpg",
+   "lines": "lines.jpg",
+   "trails": "trails.jpg",
+   "proof_before": "proof_before.jpg",
+   "proof_after": "proof_after.jpg",
+   "zooms": "zooms.jpg"
+  },
+  "stats": {
+   "Taken": "2026-10-16 22:13 (local time)",
+   "Sky in frame": "49%",
+   "Stars matched": "43",
+   "Star fit error": "0.07\u00b0",
+   "Phone sensors were off by": "0.9\u00b0",
+   "Camera facing": "north-east, 28\u00b0 up"
+  },
+  "proof": {
+   "stars": 43,
+   "shown": 8,
+   "apart_px": 2.722824792188494,
+   "apart_deg": 0.055199255736358026,
+   "held_out_px": 2.8630728472994043,
+   "held_out_deg": 0.05804247513218687,
+   "held_out_within_10px": 1.0
+  },
+  "warning": null,
+  "night": {
+   "frames": [
+    {
+     "file": "night/n000.jpg",
+     "time": "6:37 PM",
+     "sun": -3.9,
+     "phase": "civil twilight"
+    },
+    {
+     "file": "night/n001.jpg",
+     "time": "6:49 PM",
+     "sun": -6.5,
+     "phase": "nautical twilight"
+    },
+    {
+     "file": "night/n002.jpg",
+     "time": "7:01 PM",
+     "sun": -8.9,
+     "phase": "nautical twilight"
+    },
+    {
+     "file": "night/n003.jpg",
+     "time": "7:13 PM",
+     "sun": -11.3,
+     "phase": "nautical twilight"
+    },
+    {
+     "file": "night/n004.jpg",
+     "time": "7:25 PM",
+     "sun": -13.6,
+     "phase": "astronomical twilight"
+    },
+    {
+     "file": "night/n005.jpg",
+     "time": "7:37 PM",
+     "sun": -16.0,
+     "phase": "astronomical twilight"
+    },
+    {
+     "file": "night/n006.jpg",
+     "time": "7:49 PM",
+     "sun": -18.4,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n007.jpg",
+     "time": "8:01 PM",
+     "sun": -20.8,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n008.jpg",
+     "time": "8:13 PM",
+     "sun": -23.1,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n009.jpg",
+     "time": "8:25 PM",
+     "sun": -25.5,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n010.jpg",
+     "time": "8:37 PM",
+     "sun": -27.8,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n011.jpg",
+     "time": "8:49 PM",
+     "sun": -30.2,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n012.jpg",
+     "time": "9:01 PM",
+     "sun": -32.5,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n013.jpg",
+     "time": "9:13 PM",
+     "sun": -34.8,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n014.jpg",
+     "time": "9:25 PM",
+     "sun": -37.0,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n015.jpg",
+     "time": "9:37 PM",
+     "sun": -39.3,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n016.jpg",
+     "time": "9:49 PM",
+     "sun": -41.5,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n017.jpg",
+     "time": "10:01 PM",
+     "sun": -43.6,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n018.jpg",
+     "time": "10:13 PM",
+     "sun": -45.7,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n019.jpg",
+     "time": "10:25 PM",
+     "sun": -47.7,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n020.jpg",
+     "time": "10:37 PM",
+     "sun": -49.7,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n021.jpg",
+     "time": "10:49 PM",
+     "sun": -51.6,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n022.jpg",
+     "time": "11:01 PM",
+     "sun": -53.3,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n023.jpg",
+     "time": "11:13 PM",
+     "sun": -55.0,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n024.jpg",
+     "time": "11:25 PM",
+     "sun": -56.5,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n025.jpg",
+     "time": "11:37 PM",
+     "sun": -57.9,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n026.jpg",
+     "time": "11:49 PM",
+     "sun": -59.1,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n027.jpg",
+     "time": "12:01 AM",
+     "sun": -60.1,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n028.jpg",
+     "time": "12:13 AM",
+     "sun": -60.9,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n029.jpg",
+     "time": "12:25 AM",
+     "sun": -61.4,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n030.jpg",
+     "time": "12:37 AM",
+     "sun": -61.7,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n031.jpg",
+     "time": "12:49 AM",
+     "sun": -61.7,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n032.jpg",
+     "time": "1:01 AM",
+     "sun": -61.5,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n033.jpg",
+     "time": "1:13 AM",
+     "sun": -61.0,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n034.jpg",
+     "time": "1:25 AM",
+     "sun": -60.3,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n035.jpg",
+     "time": "1:37 AM",
+     "sun": -59.4,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n036.jpg",
+     "time": "1:49 AM",
+     "sun": -58.3,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n037.jpg",
+     "time": "2:01 AM",
+     "sun": -56.9,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n038.jpg",
+     "time": "2:13 AM",
+     "sun": -55.5,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n039.jpg",
+     "time": "2:25 AM",
+     "sun": -53.8,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n040.jpg",
+     "time": "2:37 AM",
+     "sun": -52.1,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n041.jpg",
+     "time": "2:49 AM",
+     "sun": -50.2,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n042.jpg",
+     "time": "3:01 AM",
+     "sun": -48.3,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n043.jpg",
+     "time": "3:13 AM",
+     "sun": -46.3,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n044.jpg",
+     "time": "3:25 AM",
+     "sun": -44.2,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n045.jpg",
+     "time": "3:37 AM",
+     "sun": -42.1,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n046.jpg",
+     "time": "3:49 AM",
+     "sun": -39.9,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n047.jpg",
+     "time": "4:01 AM",
+     "sun": -37.7,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n048.jpg",
+     "time": "4:13 AM",
+     "sun": -35.4,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n049.jpg",
+     "time": "4:25 AM",
+     "sun": -33.1,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n050.jpg",
+     "time": "4:37 AM",
+     "sun": -30.8,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n051.jpg",
+     "time": "4:49 AM",
+     "sun": -28.5,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n052.jpg",
+     "time": "5:01 AM",
+     "sun": -26.2,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n053.jpg",
+     "time": "5:13 AM",
+     "sun": -23.8,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n054.jpg",
+     "time": "5:25 AM",
+     "sun": -21.5,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n055.jpg",
+     "time": "5:37 AM",
+     "sun": -19.1,
+     "phase": "full night"
+    },
+    {
+     "file": "night/n056.jpg",
+     "time": "5:49 AM",
+     "sun": -16.7,
+     "phase": "astronomical twilight"
+    },
+    {
+     "file": "night/n057.jpg",
+     "time": "6:01 AM",
+     "sun": -14.4,
+     "phase": "astronomical twilight"
+    },
+    {
+     "file": "night/n058.jpg",
+     "time": "6:13 AM",
+     "sun": -12.0,
+     "phase": "nautical twilight"
+    },
+    {
+     "file": "night/n059.jpg",
+     "time": "6:25 AM",
+     "sun": -9.6,
+     "phase": "nautical twilight"
+    },
+    {
+     "file": "night/n060.jpg",
+     "time": "6:37 AM",
+     "sun": -7.3,
+     "phase": "nautical twilight"
+    },
+    {
+     "file": "night/n061.jpg",
+     "time": "6:49 AM",
+     "sun": -4.8,
+     "phase": "civil twilight"
+    },
+    {
+     "file": "night/n062.jpg",
+     "time": "7:01 AM",
+     "sun": -1.8,
+     "phase": "civil twilight"
+    }
+   ],
+   "photo": 18,
+   "start": "6:37 PM",
+   "end": "7:01 AM"
+  }
+ }
+}
